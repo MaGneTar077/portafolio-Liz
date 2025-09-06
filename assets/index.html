@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@100..900&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio de Liz Gonzalezrubio</title>
+    <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">LIZ_GRP21</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#about">Acerca de mí</a></li>
+                <li><a href="#skills">Habilidades</a></li>
+                <li><a href="#projects">Proyectos</a></li>
+                <li><a href="#contact">Contacto</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+        <main>
+    <section id="perfil" class="perfil-section">
+        <img src="/assets/img/foto perfil.jpg " alt="imagen de perfil Liz" class="perfil-img">
+        <h1>LIZ VANESSA GONZALEZ RUBIO PADILLA</h1>
+        <p>Estudiante bachiller del colegio Instituto San Isidro Labrador, actualmente de grado décimo y en formacion
+        para ser desarrolladora web, en el programa JovenesCreativos.</p>
+    </section>
+    </main>
+    <main>
+        <section id="about">
+            <div class="about">
+            <h1>Acerca de mí</h1>
+            <p> Soy estudiante del programa JovenesCreativos, en el cual estoy aprendiendo desarrollo de software en
+            el front-end.
+            Tengo 15 años, me gustan mucho la ciencia y la tecnología, y me gustaría aprender a programar en el futuro
+            por eso estoy aqui estudiando y ser ingeniera quimica, para unir las ciencias con la tecnología.</p>
+        </section>
+        <section id="skills">
+            <h1>Habilidades</h1>
+            <div class="habilities">
+            <div class="skill">
+                <p>HTML & CSS</p>
+                <div class="progress-bar"><div class="progress" data-width="95%"></div></div>
+                <p>95%</p>
+            </div>
+            <div class="skill">
+                <p>JavaScript & scratch</p>
+                <div class="progress-bar"><div class="progress" data-width="80%"></div></div>
+                <p>80%</p>
+            </div>
+            <div class="skill">
+                <p>Resolucion de problemas</p>
+                <div class="progress-bar"><div class="progress" data-width="95%"></div></div>
+                <p>95%</p>
+            </div>
+            <div class="skill">
+                <p>Creatividad</p>
+                <div class="progress-bar"><div class="progress" data-width="90%"></div></div>
+                <p>90%</p>
+            </div>
+        </section>
+            <section id="projects">
+            <h1>Proyectos</h1>
+            <div class="projects-container">
+                <div class="project-card">
+                    <h3>Flappy bird</h3>
+                    <p>Juego divertido, donde debes esquivar obstaculos y acercarte a la mayor cantidad de puntos posible.</p>
+                    <a href="https://scratch.mit.edu/projects/1187181516" target="_blank">Ver proyecto</a>
+                </div>
+                <div class="project-card">
+                    <h3>Tres en linea </h3>
+                    <p>Es un juego clasico jugado en parejas, donde gana quien primero complete 3 figuras en linea.</p>
+                    <a href="https://github.com/MaGneTar077/Tres-en-linea/tree/main/assets" target="_blank">Ver proyecto</a>
+                </div>
+                <div class="project-card">
+                    <h3>Pagina web de K-drama</h3>
+                    <p>Es una mini pagina donde puedes ver de que tratan algunos k-dramas recomendados, por personas que les han gustado.</p>
+                    <a href="https://github.com/MaGneTar077/web-de-kdrama" target="_blank">Ver proyecto</a>
+                </div>  
+                <div class="project-card">
+                    <h3>Genetica web</h3>
+                    <p>Es una pagina web donde puedes ver conceptos claves de la genetica y asi ampliar un poco mas el conocimiento.</p>
+                    <a href="https://github.com/MaGneTar077/genetica-web" target="_blank">Ver proyecto</a>
+                </div>  
+            </div>
+            </section>
+        <section id="contact">
+            <h1>Contacto</h1>
+            <div class="contact-container">
+            <form id="contactForm">
+                <label for="name">Nombre:</label>
+                <input type="text" id="name" name="name" required>
+                
+                <label for="email">Correo:</label>
+                <input type="email" id="email" name="email" required>
+                
+                <label for="message">Mensaje:</label>
+                <textarea id="message" name="message" required></textarea>
+                <button type="submit">Enviar</button>
+            </form>
+            <p id="formMessage"></p>
+        </section>
+    </main>
+    <footer>
+    <div class="footer-content">
+    </div>
+    <ul>
+    <li> <a href="#">facebook</a></li>
+    <li> <a href="#">instagram</a></li>
+    <li> <a href="#">X</a></li>
+    </ul>
+    <p> &copy; 2025 Liz Vanessa Gonzalez Rubio Padilla</p>
+    </footer>
+    <script src="/assets/script.js"></script>
+</body>
+</html>
